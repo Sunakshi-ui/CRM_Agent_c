@@ -1,0 +1,10 @@
+kagglehub 
+pandas 
+supabase
+dotenv
+
+langchain_groq
+langchain_core
+fastapi
+uvicorn
+scikit-learn
